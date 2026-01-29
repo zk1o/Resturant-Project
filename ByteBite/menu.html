@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/img/logo1.png">
+    <title>Menu</title>
+    <link rel="stylesheet" href="assets/css2/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+<style>
+  .fixed-img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.menu-table {
+    font-size: 1.05rem;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.menu-table thead {
+    background: #212529 !important;
+}
+
+.menu-table tbody tr:hover {
+    background-color: #f0f0f0 !important;
+    cursor: pointer;
+}
+
+.menu-table td, .menu-table th {
+    padding: 14px;
+}
+
+
+</style>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">ByteBite</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="reservation.html">Reservation</a></li>
+        <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-5 mb-5">
+
+  <h1 class="text-center mb-4">Our Menu</h1>
+  <hr>
+
+  <!-- ================= MAIN DISHES ================= -->
+  <div class="row">
+    <div class="col-12">
+      <h1 class="mb-4">Main Dishes</h1>
+    </div>
+  </div>
+
+  <div class="row g-4">
+
+    <!-- Dish 1 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="assets/img/Burger.jpg" class="card-img-top fixed-img">
+        <div class="card-body text-center">
+          <h5 class="card-title">Burger ByteBite</h5>
+          <p class="card-text">Juicy, flavorful, and grilled to perfection.</p>
+          <button class="btn btn-primary show-detail" data-id="1">Details</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dish 2 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="assets/img/Pizza.jpg" class="card-img-top fixed-img">
+        <div class="card-body text-center">
+          <h5 class="card-title">Pizza</h5>
+          <p class="card-text">Hot, cheesy, and bursting with flavor.</p>
+          <button class="btn btn-primary show-detail" data-id="2">Details</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dish 3 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="assets/img/chicken fries.jpg" class="card-img-top fixed-img">
+        <div class="card-body text-center">
+          <h5 class="card-title">Chicken Fries</h5>
+          <p class="card-text">Crispy fries topped with tender chicken bites.</p>
+          <button class="btn btn-primary show-detail" data-id="3">Details</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dish 4 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="assets/img/Chicken Fettuccine.jpg" class="card-img-top fixed-img">
+        <div class="card-body text-center">
+          <h5 class="card-title">Chicken Fettuccine</h5>
+          <p class="card-text">Creamy, rich, and packed with irresistible flavor.</p>
+          <button class="btn btn-primary show-detail" data-id="4">Details</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <hr class="mt-5">
+
+  <!-- ================= SALADS ================= -->
+  <div class="row">
+    <div class="col-12">
+      <h1 class="mb-4">Salads</h1>
+    </div>
+  </div>
+
+  <div class="row g-4">
+
+    <!-- Dish 5 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="assets/img/Caesar salad.jpg" class="card-img-top fixed-img">
+        <div class="card-body text-center">
+          <h5 class="card-title">Caesar Salad</h5>
+          <p class="card-text">Crisp, creamy, and irresistibly delicious.</p>
+          <button class="btn btn-primary show-detail" data-id="5">Details</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dish 6 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="assets/img/Fattoush salad.jpg" class="card-img-top fixed-img">
+        <div class="card-body text-center">
+          <h5 class="card-title">Fattoush Salad</h5>
+          <p class="card-text">Fresh, colorful, and full of Mediterranean goodness.</p>
+          <button class="btn btn-primary show-detail" data-id="6">Details</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <hr class="mt-5">
+
+  <!-- ================= DRINKS ================= -->
+  <div class="row">
+    <div class="col-12">
+      <h1 class="mb-4">Drinks</h1>
+    </div>
+  </div>
+
+  <div class="row g-4">
+
+    <!-- Dish 7 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="assets/img/Mango juice.jpg" class="card-img-top fixed-img">
+        <div class="card-body text-center">
+          <h5 class="card-title">Mango Juice</h5>
+          <p class="card-text">Sweet, tropical, and irresistibly smooth.</p>
+          <button class="btn btn-primary show-detail" data-id="7">Details</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dish 8 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="assets/img/cocktail.jpg" class="card-img-top fixed-img">
+        <div class="card-body text-center">
+          <h5 class="card-title">Cocktail</h5>
+          <p class="card-text">Rich, fruity, and refreshingly smooth.</p>
+          <button class="btn btn-primary show-detail" data-id="8">Details</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dish 9 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="assets/img/orange juice.jpg" class="card-img-top fixed-img">
+        <div class="card-body text-center">
+          <h5 class="card-title">Orange Juice</h5>
+          <p class="card-text">Fresh, zesty, and naturally energizing.</p>
+          <button class="btn btn-primary show-detail" data-id="9">Details</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dish 10 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="assets/img/soft drinks.jpg" class="card-img-top fixed-img">
+        <div class="card-body text-center">
+          <h5 class="card-title">Soft Drinks</h5>
+          <p class="card-text">Cold, fizzy, and irresistibly refreshing.</p>
+          <button class="btn btn-primary show-detail" data-id="10">Details</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+
+  <!-- Improved Menu Table -->
+<h3 class="mt-5 mb-3 text-center">Menu Table</h3>
+
+<div class="table-responsive">
+  <table class="table table-hover table-bordered align-middle shadow-sm menu-table">
+
+    <thead class="table-dark text-center">
+      <tr>
+        <th>Dish</th>
+        <th>Price</th>
+      </tr>
+    </thead>
+
+    <tbody class="text-center">
+
+      <tr>
+        <td>Burger ByteBite</td>
+        <td>25 SAR</td>
+      </tr>
+
+      <tr>
+        <td>Pizza</td>
+        <td>30 SAR</td>
+      </tr>
+
+      <tr>
+        <td>Chicken Fries</td>
+        <td>18 SAR</td>
+      </tr>
+
+      <tr>
+        <td>Caesar Salad</td>
+        <td>20 SAR</td>
+      </tr>
+
+      <tr>
+        <td>Fattoush Salad</td>
+        <td>19 SAR</td>
+      </tr>
+
+      <tr>
+        <td>Chicken Fettuccine</td>
+        <td>38 SAR</td>
+      </tr>
+
+      <tr>
+        <td>Mango Juice</td>
+        <td>10 SAR</td>
+      </tr>
+
+      <tr>
+        <td>Cocktail</td>
+        <td>12 SAR</td>
+      </tr>
+
+      <tr>
+        <td>Orange Juice</td>
+        <td>10 SAR</td>
+      </tr>
+
+      <tr>
+        <td>Soft Drinks</td>
+        <td>5 SAR</td>
+      </tr>
+
+    </tbody>
+
+  </table>
+</div>
+
+
+
+<!--Footer-->
+<footer class="bg-dark text-white mt-5 pt-4 pb-3">
+  <div class="container">
+
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-md-4 mb-3">
+        <h5 class="text-uppercase">ByteBite Restaurant</h5>
+        <p>
+          We serve the best dishes with fresh ingredients and authentic flavors.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-3">
+        <h5 class="text-uppercase">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="menu.html" class="text-white text-decoration-none">Menu</a></li>
+          <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
+          <li><a href="reservation.html" class="text-white text-decoration-none">Reservation</a></li>
+          <li><a href="reviews.html" class="text-white text-decoration-none">Reviews</a></li>
+          <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-4 mb-3">
+        <h5 class="text-uppercase">Contact</h5>
+        <p class="mb-1"><i class="bi bi-geo-alt"></i> Makkah, Saudi Arabia</p>
+        <p class="mb-1"><i class="bi bi-telephone"></i> +966 555 555 555</p>
+        <p class="mb-1"><i class="bi bi-envelope"></i> info@bytebite.com</p>
+        <!-- Social Links -->
+        <div class="mt-2">
+          <a href="#" class="text-white fs-4 me-3"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white fs-4 me-3"><i class="bi bi-snapchat"></i></a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <div class="text-center">
+      <p class="mb-0">© 2025 ByteBite Restaurant. All Rights Reserved.</p>
+    </div>
+
+  </div>
+</footer>
+
+<!-- Dish Details Modal -->
+<div class="modal fade" id="dishModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="dishModalLabel">Dish Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+
+        <!-- صورة الطبق -->
+        <img id="dishImage" 
+             src="" 
+             alt="Dish Image" 
+             class="img-fluid rounded mb-3" 
+             style="max-height: 220px; object-fit: cover;">
+
+        <!-- الوصف -->
+        <p id="dishDescription" class="mt-2"></p>
+
+        <!-- السعر -->
+        <p><strong>Price: </strong><span id="dishPrice"></span></p>
+
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+    <script src="assets/jjs/bootstrap.bundle.min.js"></script>
+    <script src="assets/jjs/main.js"></script>
+</body>
+</html>
